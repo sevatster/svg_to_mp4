@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <defs><linearGradient id="sea" x1="0%" x2="90%" y1="100%" y2="0%"><stop stop-color="#233f50"/><stop offset="1" stop-color="#46777c"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#sea)"/>
+  <g fill="none" stroke-linecap="round">
+    <path stroke="#719293" stroke-width="2.5" opacity=".65" d="M109 228q44-10 105 1m90-89q29-6 61 1m156 13q54-12 119 0m-553 127q42-8 81 0m-102 110q44-11 89-1m29 20q27-7 52-1m163 42q39-12 91-1m-207-83q37-8 75-1m135 25q47-12 121-2m-75 69q32-9 81-2m40-119q39-12 106 1m30 57q50-11 116 2m-57-158q29-9 71-2m-90-84q32-9 77-2m-386-29q31-7 73 1m-412-36q38-8 77 0m603 158q34-3 75 5"/>
+    <path stroke="#aec5b6" stroke-width="1.5" opacity=".65" d="M62 273q22-5 47-2m197 94q22-4 42 0m176 32q26-5 49 0m114-72q28-5 54-1m51-165q19-4 57 0m-610-36q35-8 52-1m105 324q30-4 46 0m104-303q15-2 32 0m-269 319q21-3 38 1m341 20q24-4 62 0m40-235q23-4 52 1"/>
+  </g>
+</svg>

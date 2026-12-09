@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "title": "Last Light at Paper Cape",
+  "brief": "A red-striped lighthouse on a layered cardboard islet at dusk. A cream-sailed sloop slips past the cape, two gulls skim behind it, and the last warm light picks up the paper fibers. Quiet coastal wash, felt keys and a paper hinge.",
+  "seed": 72,
+  "unit_scale": 0.05,
+  "render": {"width": 640, "height": 360, "fps": 24, "seconds": 4, "samples": 14, "vignette": 0.28},
+  "look": {"ground": "#406778", "world": "#b9d0eb", "world_strength": 0.36, "exposure": 0.22, "haze": 0.003, "haze_color": "#f5d9c4"},
+  "camera": {"lens": 39, "keyframes": [
+    {"t": 0, "position": [3.3,-9.2,6.8], "target": [0.05,0.2,1.40]},
+    {"t": 4, "position": [1.55,-9.05,6.35], "target": [0.25,0.22,1.45], "lens": 41}
+  ]},
+  "assets": {
+    "lighthouse": {"source": "lighthouse.svg", "pixels": 1280, "cut_resolution": 420, "credit": "Original vector artwork for this demo."},
+    "sailboat": {"source": "sailboat.png", "cut_svg": "sailboat-cut.svg", "detail": "fine", "credit": "Original demo illustration rasterized and re-traced as vector ink; original SVG die line."},
+    "island": {"source": "island.svg"},
+    "sea": {"source": "water.svg", "background": "opaque", "pixels": 1400},
+    "reeds": {"source": "reeds.svg", "cut_resolution": 220},
+    "rock": {"source": "rock.svg"},
+    "gull": {"source": "gull.svg"},
+    "wake": {"source": "wake.svg"}
+  },
+  "lights": [
+    {"position": [-4.5,-3.5,5.5], "target": [-0.5,0,0], "color": "#ffcf9d", "power": 1480, "size": 3.0},
+    {"position": [4.5,-4.5,6], "target": [1.0,0,0.5], "color": "#bbddff", "power": 570, "size": 5},
+    {"position": [1,4.5,5], "target": [-0.3,0,1], "color": "#f0c0a3", "power": 850, "size": 4}
+  ],
+  "objects": [
+    {"id":"sea-print","kind":"box","asset":"sea","position":[0,3,-0.015],"dimensions":[42,42,0.026],"color":"#355866"},
+    {"id":"shore-lower","kind":"cutout","asset":"island","position":[-1.80,-1.18,0.072],"rotation":[-90,0,-9],"height":4.13,"width":5.45,"thickness":0.107,"edge_color":"#6d5148"},
+    {"id":"shore-middle","kind":"cutout","asset":"island","position":[-1.80,-1.08,0.156],"rotation":[-90,0,-9],"height":3.91,"width":5.18,"thickness":0.066,"edge_color":"#aa805b"},
+    {"id":"shore-upper","kind":"cutout","asset":"island","position":[-1.80,-1.01,0.209],"rotation":[-90,0,-9],"height":3.72,"width":4.91,"thickness":0.045,"edge_color":"#8e7150"},
+    {"id":"lighthouse-plinth","kind":"cylinder","position":[-1.28,0.85,0.231],"dimensions":[1.4,0.63,0.12],"color":"#9c836a","edge_color":"#b19879"},
+    {"id":"paper-tower","kind":"cutout","asset":"lighthouse","position":[-1.28,0.85,0.351],"rotation":[0,0,15],"height":3.38,"thickness":0.036,"edge_color":"#89624f"},
+    {"id":"tower-support","kind":"box","position":[-1.33,0.98,0.351],"dimensions":[0.55,0.19,0.34],"rotation":[0,0,15],"color":"#94745b"},
+    {"id":"step-upper","kind":"box","position":[-1.24,0.48,0.231],"dimensions":[0.58,0.2,0.078],"rotation":[0,0,15],"color":"#a5835e"},
+    {"id":"step-lower","kind":"box","position":[-1.21,0.37,0.232],"dimensions":[0.68,0.18,0.041],"rotation":[0,0,15],"color":"#aa8b66"},
+    {"id":"reef-near","kind":"cutout","asset":"rock","position":[-2.38,-0.05,0.226],"rotation":[0,0,26],"height":0.45,"thickness":0.07},
+    {"id":"reef-mid","kind":"cutout","asset":"rock","position":[0.8,1.03,0.235],"rotation":[0,0,-13],"height":0.46,"thickness":0.08},
+    {"id":"reef-back","kind":"cutout","asset":"rock","position":[-2.64,1.26,0.228],"rotation":[0,0,6],"height":0.63,"thickness":0.08},
+    {"id":"reef-right","kind":"cutout","asset":"rock","position":[0.03,1.87,0.232],"rotation":[0,0,35],"height":0.50,"thickness":0.061},
+    {"id":"spit","kind":"cutout","asset":"rock","position":[-3.47,1.31,0.095],"rotation":[0,0,16],"height":0.23,"thickness":0.05},
+    {"id":"reeds-front","kind":"cutout","asset":"reeds","position":[-0.43,-0.61,0.232],"rotation":[0,0,23],"height":0.52,"thickness":0.025,"sway":4},
+    {"id":"reeds-tall","kind":"cutout","asset":"reeds","position":[-2.21,0.65,0.232],"rotation":[0,0,20],"height":0.7,"thickness":0.03,"sway":3.5},
+    {"id":"reeds-left","kind":"cutout","asset":"reeds","position":[-2.83,0.49,0.232],"rotation":[0,0,37],"height":0.31,"thickness":0.025,"sway":4},
+    {"id":"reeds-shore","kind":"cutout","asset":"reeds","position":[0.48,0.31,0.232],"rotation":[0,0,17],"height":0.57,"thickness":0.025,"sway":3.2,"fold":{"t":0.58,"seconds":0.87,"angle":75}},
+    {"id":"reeds-right","kind":"cutout","asset":"reeds","position":[0.35,1.23,0.232],"rotation":[0,0,-6],"height":0.38,"thickness":0.025,"sway":4},
+    {"id":"reeds-back","kind":"cutout","asset":"reeds","position":[-0.94,2.02,0.232],"rotation":[0,0,32],"height":0.65,"thickness":0.03,"sway":3},
+    {"id":"sloop","kind":"cutout","asset":"sailboat","position":[1.9,-1.34,0.055],"height":1.54,"thickness":0.03,"edge_color":"#7c5b46","keyframes":[
+      {"t":0,"position":[1.65,-1.45,0.04],"rotation":[-3,0,17]},
+      {"t":1.25,"position":[2.0,-1.27,0.1],"rotation":[3,-2,12]},
+      {"t":2.65,"position":[2.33,-1.11,0.056],"rotation":[-3,1,17]},
+      {"t":4,"position":[2.63,-0.97,0.095],"rotation":[3,0,13]}
+    ]},
+    {"id":"cut-paper-wake","kind":"cutout","asset":"wake","position":[1.2,-1.35,0.025],"height":0.34,"width":2.62,"thickness":0.008,"keyframes":[
+      {"t":0,"position":[1.02,-1.63,0.027],"rotation":[-90,0,14]},
+      {"t":4,"position":[2.00,-1.16,0.029],"rotation":[-90,0,14]}
+    ]},
+    {"id":"gull-lead","kind":"cutout","asset":"gull","position":[-2.1,1.98,2.0],"height":0.24,"thickness":0.02,"back":"print","keyframes":[
+      {"t":0,"position":[-2.25,2.2,2.05],"rotation":[36,2,12]},
+      {"t":2,"position":[0.1,2.1,2.35],"rotation":[14,-5,8]},
+      {"t":4,"position":[2.65,2.21,2.58],"rotation":[38,7,-2]}
+    ]},
+    {"id":"gull-trail","kind":"cutout","asset":"gull","position":[-3.3,2.2,1.9],"height":0.225,"thickness":0.02,"back":"print","keyframes":[
+      {"t":0,"position":[-3.3,2.42,1.93],"rotation":[18,-10,12]},
+      {"t":2,"position":[-1.2,2.4,2.09],"rotation":[46,6,7]},
+      {"t":4,"position":[1.52,2.44,2.38],"rotation":[17,-6,1]}
+    ]}
+  ],
+  "particles": [{"kind":"dust","count":27,"bounds_min":[-4,-3,0.3],"bounds_max":[3.5,3.5,3.4],"size":0.028,"speed":0.18,"color":"#f5d3a1"}],
+  "audio": {"score":"dusk","tempo":70,"ambience":"coast","events":[{"t":1.51,"kind":"rustle","gain":0.56,"pan":0.29},{"t":2.65,"kind":"chime","gain":0.56,"pan":-0.18}]}
+}
